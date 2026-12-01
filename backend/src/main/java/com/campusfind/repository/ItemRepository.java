@@ -20,12 +20,12 @@ public interface ItemRepository extends JpaRepository<Item, Long> {
 
     @Query("SELECT i FROM Item i WHERE " +
            "(:type IS NULL OR i.type = :type) AND " +
-           "(:category IS NULL OR LOWER(i.category) = LOWER(:category)) AND " +
+           "(:category IS NULL OR LOWER(i.category) = LOWER(CAST(:category AS string))) AND " +
            "(:status IS NULL OR i.status = :status) AND " +
            "(:query IS NULL OR :query = '' OR " +
-           " LOWER(i.title) LIKE LOWER(CONCAT('%', :query, '%')) OR " +
-           " LOWER(i.description) LIKE LOWER(CONCAT('%', :query, '%')) OR " +
-           " LOWER(i.location) LIKE LOWER(CONCAT('%', :query, '%')))")
+           " LOWER(i.title) LIKE LOWER(CONCAT('%', CAST(:query AS string), '%')) OR " +
+           " LOWER(i.description) LIKE LOWER(CONCAT('%', CAST(:query AS string), '%')) OR " +
+           " LOWER(i.location) LIKE LOWER(CONCAT('%', CAST(:query AS string), '%')))")
     Page<Item> findItemsWithFilters(
             @Param("type") ItemType type,
             @Param("category") String category,
