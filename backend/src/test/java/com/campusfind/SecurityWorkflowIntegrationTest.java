@@ -397,9 +397,9 @@ public class SecurityWorkflowIntegrationTest {
     }
 
     @Test
-    void r2StorageServiceRejectsMissingConfiguration() {
+    void supabaseStorageServiceRejectsMissingConfiguration() {
         org.junit.jupiter.api.Assertions.assertThrows(IllegalStateException.class, () ->
-                new com.campusfind.service.R2StorageService("", "bucket", "key", "secret", "https://cdn.example.com")
+                new com.campusfind.service.SupabaseStorageService("", "service-key", "campusfind-items", "campusfind-evidence")
         );
     }
 }

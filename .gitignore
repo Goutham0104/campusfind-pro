@@ -3,6 +3,8 @@
 .env.*
 !.env.example
 **/application-local.properties
+run_neon_migration_test.ps1
+run_supabase_storage_test.ps1
 
 # H2 Database, Backups & Uploaded User Files / Evidence
 backend/data/
