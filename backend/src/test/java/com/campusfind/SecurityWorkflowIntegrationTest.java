@@ -393,7 +393,7 @@ public class SecurityWorkflowIntegrationTest {
                 .locations("classpath:db/migration")
                 .load();
         var result = flyway.migrate();
-        org.junit.jupiter.api.Assertions.assertEquals(2, result.migrationsExecuted);
+        org.junit.jupiter.api.Assertions.assertEquals(3, result.migrationsExecuted);
     }
 
     @Test
