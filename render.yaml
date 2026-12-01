@@ -2,6 +2,7 @@ services:
   - type: web
     name: campusfind-pro-backend
     runtime: docker
+    plan: free
     rootDir: backend
     dockerfilePath: ./Dockerfile
     healthCheckPath: /api/items?size=1
