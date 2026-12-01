@@ -2,9 +2,8 @@
 
 A full-stack campus Lost-and-Found management platform built with **React 19 + Vite + Tailwind CSS** and **Spring Boot 3.3.4 + Java 17/21 + PostgreSQL + Supabase Storage**.
 
-- **Live Application:** https://campusfind-pro.vercel.app/
-- **Backend API:** https://campusfind-pro-backend.onrender.com
-- **GitHub Repository:** https://github.com/Goutham0104/campusfind-pro
+- **Visit CampusFind Pro:** https://campusfind-pro.vercel.app/
+- **Source Code:** https://github.com/Goutham0104/campusfind-pro
 
 ---
 
@@ -178,7 +177,7 @@ The frontend runs on `http://localhost:5173` and proxies `/api` requests to `htt
 - `SUPABASE_PRIVATE_BUCKET` (default: `campusfind-evidence`)
 
 ### Frontend (Vercel)
-- `VITE_API_BASE_URL` (e.g., `https://campusfind-pro-backend.onrender.com`)
+- `VITE_API_BASE_URL` (e.g., `https://<your-render-backend>.onrender.com`)
 
 ---
 
