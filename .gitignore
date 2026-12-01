@@ -1,0 +1,26 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+**/application-local.properties
+
+# H2 Database, Backups & Uploaded User Files / Evidence
+backend/data/
+*.mv.db
+*.trace.db
+*.lock.db
+
+# Build Outputs & Dependencies
+backend/target/
+frontend/node_modules/
+frontend/dist/
+node_modules/
+maven-tools/
+
+# Local IDE & OS Files
+.vscode/
+.idea/
+*.iml
+*.log
+.DS_Store
+Thumbs.db
